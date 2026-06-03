@@ -661,6 +661,8 @@ nav.scrolled {
 .diferencial-icon {
   font-size: 32px;
   margin-bottom: 16px;
+  display: flex;
+  justify-content: center;
 }
 
 .diferencial-title {
