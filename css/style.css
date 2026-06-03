@@ -516,7 +516,7 @@ nav.scrolled {
 }
 
 .img-services {
-  width: 32px;
+  width: 45px;
 }
 
 .servico-card:hover .servico-icon { transform: scale(1.15) rotate(-5deg); }
@@ -660,7 +660,10 @@ nav.scrolled {
 
 .diferencial-icon {
   font-size: 32px;
+  width: 45px;
   margin-bottom: 16px;
+  display: flex;
+  justify-content: center;
 }
 
 .diferencial-title {
