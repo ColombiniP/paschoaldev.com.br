@@ -514,6 +514,11 @@ nav.scrolled {
   filter: grayscale(0.3);
   transition: transform var(--transition);
 }
+
+.img-services {
+  width: 32px;
+}
+
 .servico-card:hover .servico-icon { transform: scale(1.15) rotate(-5deg); }
 
 .servico-name {
