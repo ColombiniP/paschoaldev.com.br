@@ -1158,3 +1158,24 @@ footer {
   .contato, .servicos, .portfolio, .sobre { padding: 60px 20px; }
   .cta-banner { padding: 60px 20px; }
 }
+
+/* ─── Tag de site modelo (portfólio) ─── */
+.portfolio-tag-modelo {
+  color: #FFC400;
+  background: rgba(255,196,0,0.10);
+  border: 1px dashed rgba(255,196,0,0.55);
+}
+.portfolio-card-desc a { color: var(--blue-lt); font-weight: 600; }
+
+/* ─── Páginas de serviço (SEO) ─── */
+.pagina-servico { padding: 160px 60px 80px; max-width: 1100px; margin: 0 auto; }
+.pagina-servico h1 { font-family: var(--font-display); font-size: clamp(42px, 6vw, 76px); font-weight: 800; line-height: 0.95; text-transform: uppercase; margin-bottom: 24px; }
+.pagina-servico h1 em { font-style: normal; color: var(--blue); }
+.pagina-servico h2 { font-family: var(--font-display); font-size: clamp(30px, 4vw, 46px); font-weight: 800; text-transform: uppercase; margin: 48px 0 16px; }
+.pagina-servico p, .pagina-servico li { color: rgba(255,255,255,0.72); font-size: 16px; line-height: 1.7; }
+.pagina-servico p { margin-bottom: 16px; }
+.pagina-servico ul { margin: 0 0 20px 20px; }
+.pagina-servico a { color: var(--blue-lt); }
+.pagina-servico .btn-primary { color: #fff; margin-top: 12px; }
+.breadcrumb { font-size: 13px; color: var(--muted); margin-bottom: 20px; }
+@media (max-width: 768px) { .pagina-servico { padding: 130px 24px 60px; } }
